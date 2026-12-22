@@ -1085,7 +1085,7 @@ export function useAutofuzzController() {
         repository_url: '',
         ref: '',
         workspace: '',
-        promefuzz: '',
+        promefuzz: '../PromeFuzz',
         promefuzz_config: '',
         python: '',
         jobs: 1,
